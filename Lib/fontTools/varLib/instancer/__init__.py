@@ -1477,7 +1477,7 @@ def instantiateItemVariationStore(
     conditionValues=(),
     roundDeltas=True,
 ):
-    """Compute deltas at partial location, and update varStore in-place.
+    """Compute deltas at partial location, and update itemVarStore in-place.
 
     Remove regions in which all axes were instanced, or fall outside the new axis
     limits. Scale the deltas of the remaining regions where only some of the axes
@@ -1489,7 +1489,7 @@ def instantiateItemVariationStore(
     One may call VarStore.optimize() method after this to further optimize those.
 
     Args:
-        varStore: An otTables.VarStore object (Item Variation Store)
+        itemVarStore: An otTables.VarStore object (Item Variation Store)
         fvarAxes: list of fvar's Axis objects
         axisLimits: NormalizedAxisLimits: mapping axis tags to normalized
             min/default/max axis coordinates. May not specify coordinates/ranges for

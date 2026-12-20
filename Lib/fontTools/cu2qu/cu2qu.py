@@ -557,7 +557,7 @@ def curve_to_quadratic(curve, max_err, all_quadratic=True):
     """Approximate a cubic Bezier curve with a spline of n quadratics.
 
     Args:
-        cubic (sequence): Four 2D tuples representing control points of
+        curve (sequence): Four 2D tuples representing control points of
             the cubic Bezier curve.
         max_err (double): Permitted deviation from the original curve.
         all_quadratic (bool): If True (default) returned value is a

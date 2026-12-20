@@ -1967,7 +1967,7 @@ class SinglePosBuilder(LookupBuilder):
             location: A string or tuple representing the location in the
                 original source which produced this lookup.
             glyph: A glyph name.
-            otValueRection: A ``otTables.ValueRecord`` used to position the
+            otValueRecord: A ``otTables.ValueRecord`` used to position the
                 glyph.
         """
         if otValueRecord is None:

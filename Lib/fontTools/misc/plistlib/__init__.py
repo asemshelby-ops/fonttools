@@ -597,7 +597,6 @@ def dump(
             false, they will be either stored as ASCII strings or an
             exception raised if they cannot be represented. Defaults
         pretty_print (bool): Whether to indent the output.
-        indent_level (int): Level of indentation when serializing.
 
     Raises:
         ``TypeError``
@@ -655,10 +654,9 @@ def dumps(
             false, they will be either stored as strings or an
             exception raised if they cannot be represented. Defaults
         pretty_print (bool): Whether to indent the output.
-        indent_level (int): Level of indentation when serializing.
 
     Returns:
-        string: A plist representation of the Python object.
+        bytes: A plist representation of the Python object.
 
     Raises:
         ``TypeError``
