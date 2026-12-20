@@ -69,7 +69,7 @@ def test_optional_bool():
     for v in ("auto", "AUTO", "Auto", "None", "none", "NONE"):
         assert Option.parse_optional_bool(v) is None
 
-    with pytest.raises(ValueError, match="invalid optional bool"):
+    with pytest.raises(ValueError, match="invalid optional bool: 'foobar'"):
         Option.parse_optional_bool("foobar")
 
     assert Option.validate_optional_bool(True)

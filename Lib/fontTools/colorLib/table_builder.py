@@ -215,7 +215,7 @@ class TableUnbuilder:
                 source[converter.name] = value
             else:
                 raise NotImplementedError(
-                    "Don't know how unbuild {value!r} with {converter!r}"
+                    f"Don't know how unbuild {value!r} with {converter!r}"
                 )
 
         source = self._callbackTable.get(callbackKey, lambda s: s)(source)

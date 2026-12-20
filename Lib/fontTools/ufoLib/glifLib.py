@@ -793,7 +793,7 @@ def _writeGlyphToBytes(
         from fontTools.ufoLib.errors import UnsupportedGLIFFormat
 
         raise UnsupportedGLIFFormat(
-            "Unsupported GLIF format version: {formatVersion!r}"
+            f"Unsupported GLIF format version: {formatVersion!r}"
         )
     # start
     if validate and not isinstance(glyphName, str):

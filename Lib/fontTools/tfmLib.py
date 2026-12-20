@@ -195,7 +195,7 @@ class TFM:
 
         for name, length in vars(sizes).items():
             if length < 0:
-                raise TFMException("The subfile size: '{name}' is negative!")
+                raise TFMException(f"The subfile size: '{name}' is negative!")
 
         if sizes.lh < 2:
             raise TFMException(f"The header length is only {sizes.lh}!")

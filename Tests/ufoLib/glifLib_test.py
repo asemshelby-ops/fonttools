@@ -414,3 +414,11 @@ def test_readGlyphFromString_with_pointPen_and_no_glyphObject():
     assert "beginPath" in operations
     assert "addPoint" in operations
     assert "endPath" in operations
+
+
+def test_writeGlyphToString_unsupported_format_version_message():
+    with pytest.raises(
+        UnsupportedGLIFFormat,
+        match=r"Unsupported GLIF format version: \(99, 0\)",
+    ):
+        writeGlyphToString("A", formatVersion=(99, 0))

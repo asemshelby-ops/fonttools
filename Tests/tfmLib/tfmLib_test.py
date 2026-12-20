@@ -1,5 +1,7 @@
 import glob
+import io
 import os
+import struct
 
 import pytest
 
@@ -88,3 +90,12 @@ def test_read_fontdimens_mathsy():
         "DELIM2": 1.010000228881836,
         "AXISHEIGHT": 0.25,
     }
+
+
+def test_read_negative_subfile_size_message():
+    data = struct.pack(">12h", 6, -1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+    with pytest.raises(
+        tfmLib.TFMException,
+        match="The subfile size: 'lh' is negative!",
+    ):
+        tfmLib.TFM(io.BytesIO(data))
